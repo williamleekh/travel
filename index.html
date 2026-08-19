@@ -3,330 +3,300 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>高雄墾丁2天1夜深度導航</title>
+    <title>台東兩天一夜無障礙舒心之旅</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap');
         body {
             font-family: 'Noto Sans TC', sans-serif;
-            background-color: #f0f9ff;
+            background-color: #f7f9fc;
         }
-        .timeline-line {
-            position: absolute;
-            left: 20px;
-            top: 0;
-            bottom: 0;
-            width: 2px;
-            background-color: #cbd5e1;
-            z-index: 0;
+        /* 隱藏捲軸但保留捲動功能 */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
         }
-        .card-shadow {
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-        }
-        .gradient-text {
-            background: linear-gradient(to right, #0ea5e9, #2563eb);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
         }
     </style>
 </head>
-<body class="text-slate-800 pb-20">
+<body class="text-gray-800 antialiased">
 
-    <!-- Navbar -->
-    <nav class="bg-white shadow-md sticky top-0 z-50">
-        <div class="max-w-md mx-auto px-4 py-3 flex justify-between items-center">
-            <h1 class="text-lg font-bold text-blue-600"><i class="fas fa-car-side mr-2"></i>高雄墾丁自駕遊</h1>
-            <div class="space-x-4 text-sm font-medium text-slate-500">
-                <a href="#day1" class="hover:text-blue-600 transition">Day 1</a>
-                <a href="#day2" class="hover:text-blue-600 transition">Day 2</a>
-                <a href="#tips" class="hover:text-blue-600 transition">Tips</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="relative bg-blue-600 text-white pt-10 pb-16 px-6 overflow-hidden">
-        <div class="absolute inset-0 opacity-20">
-            <i class="fas fa-water absolute -right-10 -bottom-10 text-9xl"></i>
-            <i class="fas fa-sun absolute left-10 top-10 text-6xl text-yellow-300 animate-pulse"></i>
-        </div>
-        <div class="relative z-10 max-w-md mx-auto text-center">
-            <h2 class="text-3xl font-bold mb-2">國境之南慢活旅</h2>
-            <p class="text-blue-100">高雄出發・避開人潮・深度恆春</p>
-            <div class="mt-6 bg-yellow-400 text-blue-900 px-4 py-2 rounded-lg font-bold text-sm inline-block shadow-lg">
-                <i class="fas fa-exclamation-triangle mr-1"></i> 注意屏鵝公路區間測速 (限速70)
-            </div>
-        </div>
+<div class="max-w-4xl mx-auto bg-white shadow-xl min-h-screen">
+    <!-- Header -->
+    <header class="bg-[#2c3e50] text-white p-6 text-center rounded-b-xl shadow-md relative z-10">
+        <h1 class="text-2xl md:text-3xl font-bold tracking-wider">台東兩天一夜無障礙舒心之旅</h1>
+        <p class="mt-2 text-[#bdc3c7]">8月22日 - 8月23日 ｜ 專屬行程與導航</p>
     </header>
 
-    <!-- Main Content Container -->
-    <main class="max-w-md mx-auto -mt-8 px-4 relative z-20">
-
-        <!-- Day 1 Section -->
-        <div id="day1" class="mb-12">
-            <div class="flex items-center mb-6">
-                <div class="bg-blue-600 text-white font-bold rounded-full w-10 h-10 flex items-center justify-center shadow-lg mr-3">D1</div>
-                <div>
-                    <h3 class="text-xl font-bold text-slate-800">西海岸與古城漫遊</h3>
-                    <p class="text-sm text-slate-500">入住亞曼達・泰式晚餐</p>
-                </div>
-            </div>
-
-            <div class="relative pl-8 space-y-6">
-                <div class="timeline-line"></div>
-
-                <!-- Stop 1: Fangshan Rest Stop -->
-                <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-yellow-300">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-yellow-300 w-4 h-4 rounded-full z-10"></div>
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <span class="text-xs font-bold text-yellow-600 bg-yellow-100 px-2 py-0.5 rounded">10:30</span>
-                            <h4 class="text-lg font-bold mt-1">枋山休息站</h4>
-                            <p class="text-sm text-slate-600 mt-1">海豚灣7-11。中途休息，拍海豚拱門，看海喝咖啡。</p>
-                        </div>
-                    </div>
-                    <button onclick="navTo('7-ELEVEN 枋山門市')" class="mt-3 w-full bg-slate-100 hover:bg-slate-200 text-slate-700 py-2 rounded-lg text-sm font-bold transition flex items-center justify-center">
-                        <i class="fas fa-location-arrow mr-2"></i> 導航去海豚灣
-                    </button>
-                </div>
-
-                <!-- Stop 2: Checheng -->
-                <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-yellow-500">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-yellow-500 w-4 h-4 rounded-full z-10"></div>
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <span class="text-xs font-bold text-yellow-600 bg-yellow-100 px-2 py-0.5 rounded">11:00</span>
-                            <h4 class="text-lg font-bold mt-1">車城福安宮</h4>
-                            <p class="text-sm text-slate-600 mt-1">求平安、吃林家綠豆蒜、買鹹鴨蛋。</p>
-                        </div>
-                    </div>
-                    <button onclick="navTo('車城福安宮')" class="mt-3 w-full bg-slate-100 hover:bg-slate-200 text-slate-700 py-2 rounded-lg text-sm font-bold transition flex items-center justify-center">
-                        <i class="fas fa-location-arrow mr-2"></i> 導航去這裡
-                    </button>
-                </div>
-
-                <!-- Stop 3: Houbihu -->
-                <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-blue-500">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-blue-500 w-4 h-4 rounded-full z-10"></div>
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <span class="text-xs font-bold text-blue-600 bg-blue-100 px-2 py-0.5 rounded">12:00</span>
-                            <h4 class="text-lg font-bold mt-1">後壁湖海鮮</h4>
-                            <p class="text-sm text-slate-600 mt-1">邱家或阿興生魚片。不想排隊可去紅柴坑。</p>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-2 gap-2 mt-3">
-                        <button onclick="navTo('邱家生魚片')" class="bg-blue-50 hover:bg-blue-100 text-blue-600 py-2 rounded-lg text-sm font-bold transition">
-                            <i class="fas fa-utensils mr-1"></i> 邱家
-                        </button>
-                        <button onclick="navTo('紅柴坑愛玉海產')" class="bg-blue-50 hover:bg-blue-100 text-blue-600 py-2 rounded-lg text-sm font-bold transition">
-                            <i class="fas fa-utensils mr-1"></i> 紅柴坑
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Stop 4 -->
-                <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-cyan-400">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-cyan-400 w-4 h-4 rounded-full z-10"></div>
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <span class="text-xs font-bold text-cyan-600 bg-cyan-100 px-2 py-0.5 rounded">13:30</span>
-                            <h4 class="text-lg font-bold mt-1">秘境玩水時光</h4>
-                            <p class="text-sm text-slate-600 mt-1">小巴里島岩浮潛，或後灣划獨木舟/散步。</p>
-                        </div>
-                    </div>
-                    <button onclick="navTo('小巴里島岩')" class="mt-3 w-full bg-cyan-500 hover:bg-cyan-600 text-white py-2 rounded-lg text-sm font-bold transition flex items-center justify-center shadow-md">
-                        <i class="fas fa-location-arrow mr-2"></i> 導航至小巴里島
-                    </button>
-                </div>
-
-                <!-- Stop 5 -->
-                <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-orange-400">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-orange-400 w-4 h-4 rounded-full z-10"></div>
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <span class="text-xs font-bold text-orange-600 bg-orange-100 px-2 py-0.5 rounded">15:30</span>
-                            <h4 class="text-lg font-bold mt-1">萬里桐夕陽</h4>
-                            <p class="text-sm text-slate-600 mt-1">避開關山人潮，在海龜咖啡看海角七號場景。</p>
-                        </div>
-                    </div>
-                    <button onclick="navTo('萬里桐')" class="mt-3 w-full bg-orange-500 hover:bg-orange-600 text-white py-2 rounded-lg text-sm font-bold transition flex items-center justify-center shadow-md">
-                        <i class="fas fa-camera mr-2"></i> 導航看夕陽
-                    </button>
-                </div>
-
-                <!-- Stop 6 (Accommodation) -->
-                <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-indigo-500">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-indigo-500 w-4 h-4 rounded-full z-10"></div>
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <span class="text-xs font-bold text-indigo-600 bg-indigo-100 px-2 py-0.5 rounded">17:30</span>
-                            <h4 class="text-lg font-bold mt-1">Check-in: 亞曼達會館</h4>
-                            <p class="text-sm text-slate-600 mt-1">南灣路上的摩洛哥皇宮。先辦理入住，換裝休息，體驗中東風情。</p>
-                        </div>
-                    </div>
-                    <button onclick="navTo('墾丁亞曼達會館')" class="mt-3 w-full bg-indigo-500 hover:bg-indigo-600 text-white py-2 rounded-lg text-sm font-bold transition flex items-center justify-center shadow-md">
-                        <i class="fas fa-bed mr-2"></i> 導航至亞曼達
-                    </button>
-                </div>
-
-                <!-- Stop 7 (Dinner) -->
-                <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-purple-500">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-purple-500 w-4 h-4 rounded-full z-10"></div>
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <span class="text-xs font-bold text-purple-600 bg-purple-100 px-2 py-0.5 rounded">18:30</span>
-                            <h4 class="text-lg font-bold mt-1">晚餐：墾丁大街泰式料理</h4>
-                            <p class="text-sm text-slate-600 mt-1">推薦「曼波」或「象廚」。飯後逛街或回飯店拍照。</p>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-2 gap-2 mt-3">
-                         <button onclick="navTo('曼波泰式料理')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 py-2 rounded-lg text-sm font-bold transition">
-                            <i class="fas fa-utensils mr-1"></i> 曼波泰式
-                        </button>
-                        <button onclick="navTo('象廚泰式料理')" class="bg-purple-50 hover:bg-purple-100 text-purple-600 py-2 rounded-lg text-sm font-bold transition">
-                            <i class="fas fa-utensils mr-1"></i> 象廚泰式
-                        </button>
-                    </div>
-                </div>
-            </div>
+    <!-- Map Image Section -->
+    <div class="p-4 bg-[#fef9eb] border-b border-gray-200">
+        <div class="rounded-xl overflow-hidden shadow-sm border border-orange-100">
+            <img src="edited-image.jpg" alt="台東兩天一夜無障礙行程地圖" class="w-full h-auto object-cover">
         </div>
+        <p class="text-center text-sm text-gray-500 mt-2 font-medium">✨ 點擊下方行程卡片中的「導航」按鈕即可開啟 Google Maps</p>
+    </div>
 
-        <!-- Day 2 Section -->
-        <div id="day2" class="mb-12">
-            <div class="flex items-center mb-6">
-                <div class="bg-green-600 text-white font-bold rounded-full w-10 h-10 flex items-center justify-center shadow-lg mr-3">D2</div>
-                <div>
-                    <h3 class="text-xl font-bold text-slate-800">東海岸與溫泉放鬆</h3>
-                    <p class="text-sm text-slate-500">大草原、吊橋、甕仔雞</p>
-                </div>
+    <main class="p-4 md:p-8">
+        <!-- Day 1 -->
+        <section class="mb-12">
+            <div class="inline-block bg-orange-500 text-white px-6 py-2 rounded-lg text-xl font-bold mb-6 shadow-sm">
+                Day 1：8/22 (週六) 啟程與夜市美食之夜
             </div>
-
-            <div class="relative pl-8 space-y-6">
-                <div class="timeline-line"></div>
-
-                <!-- Stop 1 -->
-                <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-green-500">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-green-500 w-4 h-4 rounded-full z-10"></div>
-                    <div>
-                        <span class="text-xs font-bold text-green-600 bg-green-100 px-2 py-0.5 rounded">09:30</span>
-                        <h4 class="text-lg font-bold mt-1">龍磐公園 & 水蛙窟</h4>
-                        <p class="text-sm text-slate-600 mt-1">壯麗崩崖地形與紐西蘭風格大草原。</p>
+            
+            <div class="space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-1 before:bg-gradient-to-b before:from-blue-400 before:to-orange-400">
+                
+                <!-- Day 1 - Event 1 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-blue-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                     </div>
-                    <button onclick="navTo('龍磐公園')" class="mt-3 w-full bg-green-500 hover:bg-green-600 text-white py-2 rounded-lg text-sm font-bold transition flex items-center justify-center shadow-md">
-                        <i class="fas fa-location-arrow mr-2"></i> 導航出發
-                    </button>
-                </div>
-
-                <!-- Stop 2 -->
-                <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-teal-500">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-teal-500 w-4 h-4 rounded-full z-10"></div>
-                    <div>
-                        <span class="text-xs font-bold text-teal-600 bg-teal-100 px-2 py-0.5 rounded">11:00</span>
-                        <h4 class="text-lg font-bold mt-1">滿州港口吊橋</h4>
-                        <p class="text-sm text-slate-600 mt-1">走吊橋看濕地出海口，人少風景美。</p>
-                    </div>
-                    <button onclick="navTo('港口吊橋')" class="mt-3 w-full bg-slate-100 hover:bg-slate-200 text-slate-700 py-2 rounded-lg text-sm font-bold transition flex items-center justify-center">
-                        <i class="fas fa-location-arrow mr-2"></i> 導航至吊橋
-                    </button>
-                </div>
-
-                <!-- Stop 3: Lunch (New) -->
-                <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-lime-500">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-lime-500 w-4 h-4 rounded-full z-10"></div>
-                    <div>
-                        <span class="text-xs font-bold text-lime-600 bg-lime-100 px-2 py-0.5 rounded">12:30</span>
-                        <h4 class="text-lg font-bold mt-1">午餐：滿州/恆春美食</h4>
-                        <p class="text-sm text-slate-600 mt-1">Rock Garden(需預約)、南方餃子館或麋谷。</p>
-                    </div>
-                    <div class="grid grid-cols-1 gap-2 mt-3">
-                         <button onclick="navTo('Rock Garden Pizza')" class="bg-lime-50 hover:bg-lime-100 text-lime-700 py-2 rounded-lg text-sm font-bold transition flex items-center justify-center">
-                            <i class="fas fa-pizza-slice mr-2"></i> Rock Garden (滿州)
-                        </button>
-                        <div class="grid grid-cols-2 gap-2">
-                             <button onclick="navTo('南方餃子館')" class="bg-lime-50 hover:bg-lime-100 text-lime-700 py-2 rounded-lg text-sm font-bold transition flex items-center justify-center">
-                                <i class="fas fa-utensils mr-2"></i> 南方餃子館
-                            </button>
-                            <button onclick="navTo('麋谷 Migu village')" class="bg-lime-50 hover:bg-lime-100 text-lime-700 py-2 rounded-lg text-sm font-bold transition flex items-center justify-center">
-                                <i class="fas fa-home mr-2"></i> 麋谷
-                            </button>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-blue-600 font-bold text-lg">09:00</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-gray-100 text-gray-600 rounded-full">啟程</span>
                         </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">高雄出發</h3>
+                        <p class="text-gray-600 text-sm">若從鳳山、大寮一帶出發，建議直接上台88快速道路接國道3號往南。</p>
                     </div>
                 </div>
 
-                <!-- Stop 4 -->
-                <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-slate-400">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-slate-400 w-4 h-4 rounded-full z-10"></div>
-                    <div>
-                        <span class="text-xs font-bold text-slate-600 bg-slate-200 px-2 py-0.5 rounded">14:00</span>
-                        <h4 class="text-lg font-bold mt-1">午後悠閒行程</h4>
-                        <p class="text-sm text-slate-600 mt-1">鹿境餵梅花鹿，或是去海生館躲太陽。</p>
+                <!-- Day 1 - Event 2 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-blue-400 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path></svg>
                     </div>
-                    <div class="grid grid-cols-2 gap-2 mt-3">
-                         <button onclick="navTo('鹿境梅花鹿生態園區')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 py-2 rounded-lg text-sm font-bold transition">
-                            <i class="fas fa-camera mr-1"></i> 鹿境
-                        </button>
-                        <button onclick="navTo('國立海洋生物博物館')" class="bg-slate-100 hover:bg-slate-200 text-slate-700 py-2 rounded-lg text-sm font-bold transition">
-                            <i class="fas fa-fish mr-1"></i> 海生館
-                        </button>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-blue-600 font-bold text-lg">10:30</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-teal-50 text-teal-700 rounded-full border border-teal-200">無障礙洗手間</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">枋山海景便利商店</h3>
+                        <p class="text-gray-600 text-sm mb-3">於 7-11海豚灣門市 稍作休息。地勢平坦，可讓家人舒展筋骨看海景。</p>
+                        <a href="https://maps.google.com/?cid=17850095025234620047" target="_blank" class="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800 bg-blue-50 px-3 py-1.5 rounded-lg transition-colors">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            開啟導航
+                        </a>
                     </div>
                 </div>
 
-                 <!-- Stop 5 -->
-                 <div class="relative bg-white p-4 rounded-xl card-shadow border-l-4 border-red-500">
-                    <div class="absolute -left-10 top-4 bg-white border-2 border-red-500 w-4 h-4 rounded-full z-10"></div>
-                    <div>
-                        <span class="text-xs font-bold text-red-600 bg-red-100 px-2 py-0.5 rounded">16:30</span>
-                        <h4 class="text-lg font-bold mt-1">枋山甕仔雞 (晚餐)</h4>
-                        <p class="text-sm text-slate-600 mt-1">回程必吃！皮脆肉多汁，吃飽直接回家。</p>
+                <!-- Day 1 - Event 3 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-orange-400 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 15.546c-.523 0-1.046.151-1.5.454a2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.701 2.701 0 00-1.5-.454M9 6v2m3-2v2m3-2v2M9 3h.01M12 3h.01M15 3h.01M21 21v-7a2 2 0 00-2-2H5a2 2 0 00-2 2v7h18zm-3-9v-2a2 2 0 00-2-2H8a2 2 0 00-2 2v2h12z"></path></svg>
                     </div>
-                    <div class="grid grid-cols-1 gap-2 mt-3">
-                        <button onclick="navTo('枋山茶壺雞')" class="w-full bg-red-500 hover:bg-red-600 text-white py-2 rounded-lg text-sm font-bold transition flex items-center justify-center shadow-md">
-                            <i class="fas fa-drumstick-bite mr-2"></i> 導航：枋山茶壺雞
-                        </button>
-                   </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-blue-600 font-bold text-lg">12:00</span>
+                            <div class="flex gap-1">
+                                <span class="text-xs font-bold px-2 py-1 bg-orange-50 text-orange-700 rounded-full border border-orange-200">午餐</span>
+                                <span class="text-xs font-bold px-2 py-1 bg-teal-50 text-teal-700 rounded-full border border-teal-200">有電梯</span>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">大武之心南迴驛</h3>
+                        <p class="text-gray-600 text-sm mb-3">南迴公路最新大型休息站，全區平坦附設電梯。美食選擇多，輪椅進出方便。</p>
+                        <a href="https://maps.google.com/?cid=6716250650414807927" target="_blank" class="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800 bg-blue-50 px-3 py-1.5 rounded-lg transition-colors">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            開啟導航
+                        </a>
+                    </div>
                 </div>
+
+                <!-- Day 1 - Event 4 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-blue-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-blue-600 font-bold text-lg">14:30</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-teal-50 text-teal-700 rounded-full border border-teal-200">免下車看海</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">千禧曙光紀念園區</h3>
+                        <p class="text-gray-600 text-sm mb-3">停車場旁即可直擊太平洋絕美海岸線，無須攀爬陡峭階梯。</p>
+                        <a href="https://maps.google.com/?cid=16024244452368414110" target="_blank" class="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800 bg-blue-50 px-3 py-1.5 rounded-lg transition-colors">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            開啟導航
+                        </a>
+                    </div>
+                </div>
+
+                 <!-- Day 1 - Event 5 -->
+                 <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-indigo-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-blue-600 font-bold text-lg">16:00</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-indigo-50 text-indigo-700 rounded-full border border-indigo-200">住宿</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">入住 台東桂田喜來登</h3>
+                        <p class="text-gray-600 text-sm mb-3">辦理入住，讓受傷家人在舒適無障礙客房休息。電話：089-328858。</p>
+                        <a href="https://maps.google.com/?cid=3217584988872793825" target="_blank" class="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800 bg-blue-50 px-3 py-1.5 rounded-lg transition-colors">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            開啟導航
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Day 1 - Event 6 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-blue-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-blue-600 font-bold text-lg">17:00</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-teal-50 text-teal-700 rounded-full border border-teal-200">平坦好推</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">鐵花新聚落散步</h3>
+                        <p class="text-gray-600 text-sm mb-3">距飯店步行約10分。舊鐵道與柏油路面平坦，適合推輪椅感受傍晚氛圍。</p>
+                        <a href="https://maps.google.com/?cid=8078281858097513298" target="_blank" class="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800 bg-blue-50 px-3 py-1.5 rounded-lg transition-colors">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            開啟導航
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Day 1 - Event 7 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-orange-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 11V9a2 2 0 00-2-2m2 4v4a2 2 0 104 0v-1m-4-3H9m2 0h4m6 1a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-blue-600 font-bold text-lg">18:30</span>
+                            <div class="flex gap-1">
+                                <span class="text-xs font-bold px-2 py-1 bg-orange-50 text-orange-700 rounded-full border border-orange-200">晚餐</span>
+                                <span class="text-xs font-bold px-2 py-1 bg-indigo-50 text-indigo-700 rounded-full border border-indigo-200">外帶回房</span>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">正氣路觀光夜市</h3>
+                        <p class="text-gray-600 text-sm mb-3">攤位就在飯店正門口！家人下樓買林家臭豆腐、阿鈜炸雞，帶回房內舒適用餐。</p>
+                        <a href="https://maps.google.com/?cid=16416896753730649956" target="_blank" class="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800 bg-blue-50 px-3 py-1.5 rounded-lg transition-colors">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            開啟導航
+                        </a>
+                    </div>
+                </div>
+
             </div>
-        </div>
+        </section>
 
-        <!-- Tips Section -->
-        <div id="tips" class="bg-white rounded-xl shadow-lg p-6 mb-8 border border-slate-100">
-            <h3 class="text-lg font-bold mb-4 flex items-center text-slate-700"><i class="fas fa-lightbulb text-yellow-500 mr-2"></i> 自駕小撇步</h3>
-            <ul class="space-y-3 text-sm text-slate-600">
-                <li class="flex items-start">
-                    <i class="fas fa-tachometer-alt mt-1 mr-2 text-red-500"></i>
-                    <span><strong>小心測速：</strong> 屏鵝公路、台1線沿途多區間測速（限速70），請善用定速。</span>
-                </li>
-                <li class="flex items-start">
-                    <i class="fas fa-sun mt-1 mr-2 text-orange-500"></i>
-                    <span><strong>防曬與逆光：</strong> 回程下午往高雄方向會大逆光，駕駛請備好墨鏡。</span>
-                </li>
-                <li class="flex items-start">
-                    <i class="fas fa-camera mt-1 mr-2 text-indigo-500"></i>
-                    <span><strong>亞曼達拍照：</strong> 飯店內很漂亮，記得帶漂亮的衣服或利用飯店的服裝租借服務拍照喔！</span>
-                </li>
+        <!-- Day 2 -->
+        <section>
+            <div class="inline-block bg-teal-500 text-white px-6 py-2 rounded-lg text-xl font-bold mb-6 shadow-sm">
+                Day 2：8/23 (週日) 芬多精與海岸線
+            </div>
+            
+            <div class="space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-1 before:bg-gradient-to-b before:from-orange-400 before:to-teal-400">
+                
+                <!-- Day 2 - Event 1 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-orange-400 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 15.546c-.523 0-1.046.151-1.5.454a2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.701 2.701 0 00-1.5-.454M9 6v2m3-2v2m3-2v2M9 3h.01M12 3h.01M15 3h.01M21 21v-7a2 2 0 00-2-2H5a2 2 0 00-2 2v7h18zm-3-9v-2a2 2 0 00-2-2H8a2 2 0 00-2 2v2h12z"></path></svg>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-teal-600 font-bold text-lg">08:30</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-orange-50 text-orange-700 rounded-full border border-orange-200">早餐</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">飯店自助早餐</h3>
+                        <p class="text-gray-600 text-sm">在飯店內悠閒享用豐盛早餐，補足今日活力。</p>
+                    </div>
+                </div>
+
+                <!-- Day 2 - Event 2 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-green-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-teal-600 font-bold text-lg">10:30</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-green-50 text-green-700 rounded-full border border-green-200">電動車代步</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">台東森林公園 (琵琶湖)</h3>
+                        <p class="text-gray-600 text-sm mb-3">步道平坦。建議租借「電動四輪敞篷車」，受傷家人直接上車，全家輕鬆遊湖。</p>
+                        <a href="https://maps.google.com/?cid=3083610356253578014" target="_blank" class="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800 bg-blue-50 px-3 py-1.5 rounded-lg transition-colors">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            開啟導航
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Day 2 - Event 3 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-orange-400 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 15.546c-.523 0-1.046.151-1.5.454a2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.701 2.701 0 00-1.5-.454M9 6v2m3-2v2m3-2v2M9 3h.01M12 3h.01M15 3h.01M21 21v-7a2 2 0 00-2-2H5a2 2 0 00-2 2v7h18zm-3-9v-2a2 2 0 00-2-2H8a2 2 0 00-2 2v2h12z"></path></svg>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-teal-600 font-bold text-lg">12:30</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-orange-50 text-orange-700 rounded-full border border-orange-200">午餐</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">富岡漁港特選海產</h3>
+                        <p class="text-gray-600 text-sm mb-3">海鮮餐廳一樓空間寬敞，適合輪椅進入。(或選擇市區米苔目外帶)</p>
+                        <a href="https://maps.google.com/?cid=3247606492073006258" target="_blank" class="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800 bg-blue-50 px-3 py-1.5 rounded-lg transition-colors">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            開啟導航
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Day 2 - Event 4 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-blue-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-teal-600 font-bold text-lg">14:00</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-teal-50 text-teal-700 rounded-full border border-teal-200">輪椅友善</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">加路蘭遊憩區</h3>
+                        <p class="text-gray-600 text-sm mb-3">平坦草地與無敵海景。設有無障礙洗手間與步道，漂流木藝術很好拍。</p>
+                        <a href="https://maps.google.com/?cid=11568120163344931749" target="_blank" class="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800 bg-blue-50 px-3 py-1.5 rounded-lg transition-colors">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            開啟導航
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Day 2 - Event 5 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-gray-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 rounded-xl shadow-md border border-gray-100 ml-4 md:ml-0 hover:shadow-lg transition-shadow">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-teal-600 font-bold text-lg">15:30</span>
+                            <span class="text-xs font-bold px-2 py-1 bg-gray-100 text-gray-600 rounded-full border border-gray-200">平安賦歸</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">啟程返家</h3>
+                        <p class="text-gray-600 text-sm">沿南迴公路南下，預計傍晚抵達溫暖的家。</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer Notes -->
+        <div class="mt-12 bg-blue-50 p-6 rounded-xl border border-blue-100">
+            <h4 class="font-bold text-blue-800 mb-2 flex items-center">
+                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                貼心提醒
+            </h4>
+            <ul class="list-disc list-inside text-sm text-blue-900 space-y-1">
+                <li>8月底氣候炎熱，請為家人準備防曬用品及充足飲水。</li>
+                <li>部分海景為露天區域，推行輪椅時請注意防曬。</li>
+                <li>出發前建議再次致電台東桂田喜來登，確認無障礙房型安排。</li>
             </ul>
         </div>
-        
-        <footer class="text-center text-xs text-slate-400 pb-4">
-            <p>Have a nice trip! 🚗</p>
-        </footer>
-
     </main>
+</div>
 
-    <!-- Floating Action Button for Home -->
-    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 bg-blue-600 text-white w-12 h-12 rounded-full shadow-xl flex items-center justify-center hover:bg-blue-700 transition z-50">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <script>
-        function navTo(location) {
-            // Check if user is on mobile to try and open app directly, otherwise generic map search
-            // Using query allows user to see reviews/photos before hitting "Directions"
-            const url = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}`;
-            window.open(url, '_blank');
-        }
-    </script>
 </body>
 </html>
